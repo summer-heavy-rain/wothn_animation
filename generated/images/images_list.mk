@@ -1,0 +1,1 @@
+GEN_CSRCS += _txt01_alpha_233x137.c screen_animimg_1scene1.c _blackslide_alpha_280x83.c _blackslide_alpha_280x50.c

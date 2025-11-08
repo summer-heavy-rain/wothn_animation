@@ -1,0 +1,149 @@
+build/object/lv_draw_triangle.o: \
+ e:\lvgl_project\demo03\lvgl\src\draw\lv_draw_triangle.c \
+ e:\lvgl_project\demo03\lvgl\src\draw\lv_draw.h \
+ e:\lvgl_project\demo03\lvgl\src\lv_conf_internal.h \
+ e:\lvgl_project\demo03\lvgl\src\lv_conf_kconfig.h \
+ E:/lvgl_project/demo03/lvgl-simulator/lv_conf.h \
+ e:\lvgl_project\demo03\custom\lv_conf_ext.h \
+ e:\lvgl_project\demo03\lvgl\src\misc\lv_style.h \
+ e:\lvgl_project\demo03\lvgl\src\font\lv_font.h \
+ e:\lvgl_project\demo03\lvgl\src\lv_conf_internal.h \
+ e:\lvgl_project\demo03\lvgl\src\font\lv_symbol_def.h \
+ e:\lvgl_project\demo03\lvgl\src\misc\lv_area.h \
+ e:\lvgl_project\demo03\lvgl\src\lv_conf_internal.h \
+ e:\lvgl_project\demo03\lvgl\src\misc\lv_color.h \
+ e:\lvgl_project\demo03\lvgl\src\misc\lv_assert.h \
+ e:\lvgl_project\demo03\lvgl\src\misc\lv_log.h \
+ e:\lvgl_project\demo03\lvgl\src\misc\lv_types.h \
+ e:\lvgl_project\demo03\lvgl\src\misc\lv_mem.h \
+ e:\lvgl_project\demo03\lvgl\src\misc\lv_math.h \
+ e:\lvgl_project\demo03\lvgl\src\misc\lv_area.h \
+ e:\lvgl_project\demo03\lvgl\src\misc\lv_anim.h \
+ e:\lvgl_project\demo03\lvgl\src\misc\lv_txt.h \
+ e:\lvgl_project\demo03\lvgl\src\misc\lv_printf.h \
+ e:\lvgl_project\demo03\lvgl\src\misc\lv_bidi.h \
+ e:\lvgl_project\demo03\lvgl\src\misc\lv_style_gen.h \
+ e:\lvgl_project\demo03\lvgl\src\misc\lv_txt.h \
+ e:\lvgl_project\demo03\lvgl\src\draw\lv_img_decoder.h \
+ e:\lvgl_project\demo03\lvgl\src\draw\lv_img_buf.h \
+ e:\lvgl_project\demo03\lvgl\src\misc\lv_color.h \
+ e:\lvgl_project\demo03\lvgl\src\misc\lv_area.h \
+ e:\lvgl_project\demo03\lvgl\src\misc\lv_fs.h \
+ e:\lvgl_project\demo03\lvgl\src\misc\lv_types.h \
+ e:\lvgl_project\demo03\lvgl\src\draw\lv_img_cache.h \
+ e:\lvgl_project\demo03\lvgl\src\draw\lv_draw_rect.h \
+ e:\lvgl_project\demo03\lvgl\src\draw\sw/lv_draw_sw_gradient.h \
+ e:\lvgl_project\demo03\lvgl\src\misc\lv_color.h \
+ e:\lvgl_project\demo03\lvgl\src\misc\lv_style.h \
+ e:\lvgl_project\demo03\lvgl\src\draw\sw/lv_draw_sw_dither.h \
+ e:\lvgl_project\demo03\lvgl\src\core\lv_obj_pos.h \
+ e:\lvgl_project\demo03\lvgl\src\misc\lv_area.h \
+ e:\lvgl_project\demo03\lvgl\src\draw\lv_draw_label.h \
+ e:\lvgl_project\demo03\lvgl\src\misc\lv_bidi.h \
+ e:\lvgl_project\demo03\lvgl\src\draw\lv_draw_img.h \
+ e:\lvgl_project\demo03\lvgl\src\draw\lv_draw_line.h \
+ e:\lvgl_project\demo03\lvgl\src\draw\lv_draw_triangle.h \
+ e:\lvgl_project\demo03\lvgl\src\draw\lv_draw_arc.h \
+ e:\lvgl_project\demo03\lvgl\src\draw\lv_draw_mask.h \
+ e:\lvgl_project\demo03\lvgl\src\misc\lv_math.h \
+ e:\lvgl_project\demo03\lvgl\src\draw\lv_draw_transform.h \
+ e:\lvgl_project\demo03\lvgl\src\draw\lv_draw_layer.h \
+ e:\lvgl_project\demo03\lvgl\src\misc\lv_mem.h
+
+e:\lvgl_project\demo03\lvgl\src\draw\lv_draw.h:
+
+e:\lvgl_project\demo03\lvgl\src\lv_conf_internal.h:
+
+e:\lvgl_project\demo03\lvgl\src\lv_conf_kconfig.h:
+
+E:/lvgl_project/demo03/lvgl-simulator/lv_conf.h:
+
+e:\lvgl_project\demo03\custom\lv_conf_ext.h:
+
+e:\lvgl_project\demo03\lvgl\src\misc\lv_style.h:
+
+e:\lvgl_project\demo03\lvgl\src\font\lv_font.h:
+
+e:\lvgl_project\demo03\lvgl\src\lv_conf_internal.h:
+
+e:\lvgl_project\demo03\lvgl\src\font\lv_symbol_def.h:
+
+e:\lvgl_project\demo03\lvgl\src\misc\lv_area.h:
+
+e:\lvgl_project\demo03\lvgl\src\lv_conf_internal.h:
+
+e:\lvgl_project\demo03\lvgl\src\misc\lv_color.h:
+
+e:\lvgl_project\demo03\lvgl\src\misc\lv_assert.h:
+
+e:\lvgl_project\demo03\lvgl\src\misc\lv_log.h:
+
+e:\lvgl_project\demo03\lvgl\src\misc\lv_types.h:
+
+e:\lvgl_project\demo03\lvgl\src\misc\lv_mem.h:
+
+e:\lvgl_project\demo03\lvgl\src\misc\lv_math.h:
+
+e:\lvgl_project\demo03\lvgl\src\misc\lv_area.h:
+
+e:\lvgl_project\demo03\lvgl\src\misc\lv_anim.h:
+
+e:\lvgl_project\demo03\lvgl\src\misc\lv_txt.h:
+
+e:\lvgl_project\demo03\lvgl\src\misc\lv_printf.h:
+
+e:\lvgl_project\demo03\lvgl\src\misc\lv_bidi.h:
+
+e:\lvgl_project\demo03\lvgl\src\misc\lv_style_gen.h:
+
+e:\lvgl_project\demo03\lvgl\src\misc\lv_txt.h:
+
+e:\lvgl_project\demo03\lvgl\src\draw\lv_img_decoder.h:
+
+e:\lvgl_project\demo03\lvgl\src\draw\lv_img_buf.h:
+
+e:\lvgl_project\demo03\lvgl\src\misc\lv_color.h:
+
+e:\lvgl_project\demo03\lvgl\src\misc\lv_area.h:
+
+e:\lvgl_project\demo03\lvgl\src\misc\lv_fs.h:
+
+e:\lvgl_project\demo03\lvgl\src\misc\lv_types.h:
+
+e:\lvgl_project\demo03\lvgl\src\draw\lv_img_cache.h:
+
+e:\lvgl_project\demo03\lvgl\src\draw\lv_draw_rect.h:
+
+e:\lvgl_project\demo03\lvgl\src\draw\sw/lv_draw_sw_gradient.h:
+
+e:\lvgl_project\demo03\lvgl\src\misc\lv_color.h:
+
+e:\lvgl_project\demo03\lvgl\src\misc\lv_style.h:
+
+e:\lvgl_project\demo03\lvgl\src\draw\sw/lv_draw_sw_dither.h:
+
+e:\lvgl_project\demo03\lvgl\src\core\lv_obj_pos.h:
+
+e:\lvgl_project\demo03\lvgl\src\misc\lv_area.h:
+
+e:\lvgl_project\demo03\lvgl\src\draw\lv_draw_label.h:
+
+e:\lvgl_project\demo03\lvgl\src\misc\lv_bidi.h:
+
+e:\lvgl_project\demo03\lvgl\src\draw\lv_draw_img.h:
+
+e:\lvgl_project\demo03\lvgl\src\draw\lv_draw_line.h:
+
+e:\lvgl_project\demo03\lvgl\src\draw\lv_draw_triangle.h:
+
+e:\lvgl_project\demo03\lvgl\src\draw\lv_draw_arc.h:
+
+e:\lvgl_project\demo03\lvgl\src\draw\lv_draw_mask.h:
+
+e:\lvgl_project\demo03\lvgl\src\misc\lv_math.h:
+
+e:\lvgl_project\demo03\lvgl\src\draw\lv_draw_transform.h:
+
+e:\lvgl_project\demo03\lvgl\src\draw\lv_draw_layer.h:
+
+e:\lvgl_project\demo03\lvgl\src\misc\lv_mem.h:
